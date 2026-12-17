@@ -1,0 +1,4 @@
+.DS_Store
+wazuh-install-files.tar
+wazuh-passwords.txt
+*.log
